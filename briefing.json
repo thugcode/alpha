@@ -1,38 +1,6 @@
 {
- "updatedAt": "2026-12-13T08:11:00+09:00",
+ "updatedAt": "2026-12-14T08:08:00+09:00",
  "opportunities": [
-  {
-   "type": "인턴",
-   "title": "AI Engineer 체험형 인턴",
-   "org": "네이버웹툰",
-   "fields": [
-    "IT·데이터·AI"
-   ],
-   "deadline": "2026-12-13",
-   "url": "https://recruit.webtoonscorp.com/rcrt/view.do?annoId=30005739&lang=ko"
-  },
-  {
-   "type": "대외활동",
-   "title": "닥터마틴 The Bounce Project 8기 서포터즈",
-   "org": "닥터마틴",
-   "fields": [
-    "마케팅·광고",
-    "콘텐츠·영상"
-   ],
-   "deadline": "2026-12-13",
-   "url": "https://linkareer.com/activity/367237"
-  },
-  {
-   "type": "대외활동",
-   "title": "KT&G 상상마당 서포터즈 THE B 23기(15명)",
-   "org": "KT&G 상상마당",
-   "fields": [
-    "콘텐츠·영상",
-    "마케팅·광고"
-   ],
-   "deadline": "2026-12-13",
-   "url": "https://linkareer.com/activity/366689"
-  },
   {
    "type": "공모전",
    "title": "2026 국가시범도시 AI 아이디어·기술 공모전",
@@ -619,7 +587,7 @@
  "tracks": {
   "military": {
    "name": "군 장병",
-   "updatedAt": "2026-12-13T08:11:00+09:00",
+   "updatedAt": "2026-12-14T08:08:00+09:00",
    "oppNote": "현역 장병·간부 기준이다. 제대군인지원센터 프로그램은 복무 기간 등 대상 조건이 있다. 공모전·대외활동은 온라인으로 참여할 수 있는 것을 골랐고, 장병 참가 가능 여부는 공고에서 확인한다.",
    "opportunities": [
     {
@@ -954,31 +922,9 @@
   },
   "civilian": {
    "name": "군무원",
-   "updatedAt": "2026-12-13T08:11:00+09:00",
+   "updatedAt": "2026-12-14T08:08:00+09:00",
    "oppNote": "근무와 병행할 수 있는 온라인 공모전·대외활동을 모았다. 겸직·외부 활동은 소속 기관 규정을 먼저 확인한다.",
    "opportunities": [
-    {
-     "type": "공모전",
-     "title": "Post 수출 1조 달러 청년 아이디어 공모전",
-     "org": "KOTRA",
-     "fields": [
-      "금융·경제",
-      "기획·전략"
-     ],
-     "deadline": "2026-12-13",
-     "url": "https://linkareer.com/activity/366898"
-    },
-    {
-     "type": "공모전",
-     "title": "2026 국가시범도시 AI 아이디어·기술 공모전",
-     "org": "국토교통부",
-     "fields": [
-      "IT·데이터·AI",
-      "기획·전략"
-     ],
-     "deadline": "2026-12-14",
-     "url": "https://smartcity-ai.kr/"
-    },
     {
      "type": "대외활동",
      "title": "괴산군 제6기 SNS 서포터즈",
@@ -1035,6 +981,17 @@
     },
     {
      "type": "공모전",
+     "title": "2027 국가유산 재난안전 공모전(동영상·포스터, 국민 누구나)",
+     "org": "국가유산청",
+     "fields": [
+      "사회·공공",
+      "콘텐츠·영상"
+     ],
+     "deadline": "2026-12-28",
+     "url": "https://linkareer.com/activity/366552"
+    },
+    {
+     "type": "공모전",
      "title": "전세사기 ZERO 챌린지 청년 전세사기 피해예방 수기 공모전",
      "org": "주택도시보증공사·KB국민은행",
      "fields": [
@@ -1043,6 +1000,28 @@
      ],
      "deadline": "2026-12-31",
      "url": "https://www.all-con.co.kr/view/contest/545448"
+    },
+    {
+     "type": "공모전",
+     "title": "사랑의열매 배분사업 아이디어 공모전(개인·5인 이내 팀)",
+     "org": "사회복지공동모금회",
+     "fields": [
+      "사회·공공",
+      "기획·전략"
+     ],
+     "deadline": "2027-01-15",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=243227"
+    },
+    {
+     "type": "공모전",
+     "title": "상주시 대표축제 대국민 아이디어 공모전(만 19세 이상)",
+     "org": "경북 상주시",
+     "fields": [
+      "기획·전략",
+      "문화·여행"
+     ],
+     "deadline": "2027-01-15",
+     "url": "https://sangjufestival.com/"
     },
     {
      "type": "교육·지원",
@@ -1064,6 +1043,16 @@
      ],
      "deadline": null,
      "url": "https://www.geps.or.kr/bizInformation_retireAssist_online_process"
+    },
+    {
+     "type": "교육·지원",
+     "title": "공무원 마음건강센터 무료 상담·심리검사(가족 포함)",
+     "org": "인사혁신처",
+     "fields": [
+      "사회·공공"
+     ],
+     "deadline": null,
+     "url": "https://www.mpm.go.kr/mpm/info/compens/compens06/"
     }
    ],
    "sections": [
@@ -1072,6 +1061,14 @@
      "title": "군무원 소식",
      "short": "군무원 소식",
      "items": [
+      {
+       "tag": "전 군",
+       "t": "군 경력증명서, 정부24에서 전군 통합 발급 시작",
+       "s": "행정안전부와 국방부가 12월 11일부터 육·해·공군과 해병대 경력증명서를 정부24에서 한 번에 발급하는 서비스를 열었다. 현역과 전역 장병뿐 아니라 군무원도 대상이며, 복무역량 및 성과인정서 등 군 관련 서류 8종을 받을 수 있다.",
+       "src": "정책브리핑",
+       "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148970968",
+       "date": "12.11"
+      },
       {
        "tag": "전 군",
        "t": "825조 원 규모 2027년 예산안 국회 통과, 공무원 보수 인상도 반영 단계로",
@@ -1160,7 +1157,7 @@
      "items": [
       {
        "t": "2027년 군무원 채용 계획 아직 발표 전",
-       "s": "12월 13일 기준으로 2027년 국방부 군무원 공개채용 계획은 공고되지 않았다. 올해 계획이 4월 초에 나왔던 만큼 내년 공고도 봄 무렵으로 예상되며, 국방부 군무원채용관리 누리집을 수시로 살펴보면 된다.",
+       "s": "12월 14일 기준으로 2027년 국방부 군무원 공개채용 계획은 아직 공고되지 않았다. 올해 계획이 4월 초에 나왔던 만큼 내년 공고도 봄 무렵으로 예상되며, 국방부 군무원채용관리 누리집을 수시로 살펴보면 된다.",
        "src": "정책브리핑",
        "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156752592&call_from=rsslink",
        "date": "발표 대기"
@@ -1186,8 +1183,8 @@
        "s": "시험은 12월 27일이며 정기 접수는 12월 14일 오전 10시에 끝난다. 놓쳤다면 12월 16일부터 23일까지 특별추가 접수를 이용할 수 있고, 성적은 2027년 1월 6일에 나온다.",
        "src": "YBM 토익",
        "url": "https://exam.toeic.co.kr/",
-       "deadline": "2026-12-14",
-       "date": "12.14 접수 마감"
+       "deadline": "2026-12-23",
+       "date": "12.23 추가접수 마감"
       },
       {
        "t": "토익 제587회, 2027년 첫 정기시험",
@@ -1211,7 +1208,7 @@
   },
   "public": {
    "name": "공무원·공기업 준비",
-   "updatedAt": "2026-12-13T08:11:00+09:00",
+   "updatedAt": "2026-12-14T08:08:00+09:00",
    "oppNote": "공공기관·정부·지자체가 여는 인턴, 서포터즈, 공모전을 모았다. 공공 분야 대외활동 경력은 공기업 서류와 면접에서 활용하기 좋다.",
    "opportunities": [
     {
@@ -1249,6 +1246,17 @@
     },
     {
      "type": "인턴",
+     "title": "2026년 체험형 청년인턴 1명(본부 고용환경부 BF인증팀, 경기)",
+     "org": "한국장애인고용공단",
+     "fields": [
+      "사회·공공",
+      "경영·인사"
+     ],
+     "deadline": "2026-12-16",
+     "url": "https://m.incruit.com/jobdb_info/jobpost.asp?job=2612100000053"
+    },
+    {
+     "type": "인턴",
      "title": "2027년 겨울방학 대학생 아르바이트 45명(행정·복지 등)",
      "org": "서울 동작구",
      "fields": [
@@ -1268,28 +1276,6 @@
      ],
      "deadline": "2026-12-18",
      "url": "https://www.timenews.co.kr/article/1785963"
-    },
-    {
-     "type": "대외활동",
-     "title": "2027 행복한 교육 명예기자 20명 내외(교육 소식 취재·기사)",
-     "org": "교육부",
-     "fields": [
-      "콘텐츠·영상",
-      "사회·공공"
-     ],
-     "deadline": "2026-12-13",
-     "url": "https://linkareer.com/activity/367815"
-    },
-    {
-     "type": "대외활동",
-     "title": "2027 경상북도 SNS 서포터즈(블로그 또는 릴스 택1)",
-     "org": "경상북도",
-     "fields": [
-      "콘텐츠·영상",
-      "문화·여행"
-     ],
-     "deadline": "2026-12-13",
-     "url": "https://www.superookie.com/activities/6b07940da478950b42187bd3"
     },
     {
      "type": "대외활동",
@@ -1366,17 +1352,6 @@
      ],
      "deadline": "2026-12-21",
      "url": "http://www.nbn-news.co.kr/news/articleView.html?idxno=88450"
-    },
-    {
-     "type": "공모전",
-     "title": "2026 사회연대경제 AI 뮤직비디오(영상) 공모전",
-     "org": "경상북도",
-     "fields": [
-      "콘텐츠·영상",
-      "사회·공공"
-     ],
-     "deadline": "2026-12-13",
-     "url": "https://linkareer.com/activity/369259"
     },
     {
      "type": "공모전",
@@ -4192,6 +4167,34 @@
   {
    "name": "타임뉴스",
    "url": "https://www.timenews.co.kr/"
+  },
+  {
+   "name": "머니투데이(코스피 12.11 마감 확인)",
+   "url": "https://www.mt.co.kr/article/2026121115435141074"
+  },
+  {
+   "name": "La Nacion/AP(미국 12.11 지수 흐름)",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+  },
+  {
+   "name": "정책브리핑(군 경력증명서 정부24 발급)",
+   "url": "https://m.korea.kr/news/policyNewsView.do?newsId=148970968"
+  },
+  {
+   "name": "링커리어(국가유산 재난안전 공모전)",
+   "url": "https://linkareer.com/activity/366552"
+  },
+  {
+   "name": "한국NGO신문(사랑의열매 아이디어 공모전)",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=243227"
+  },
+  {
+   "name": "인사혁신처 공무원 마음건강센터",
+   "url": "https://www.mpm.go.kr/mpm/info/compens/compens06/"
+  },
+  {
+   "name": "인크루트(한국장애인고용공단 체험형 청년인턴)",
+   "url": "https://m.incruit.com/jobdb_info/jobpost.asp?job=2612100000053"
   }
  ]
 }
